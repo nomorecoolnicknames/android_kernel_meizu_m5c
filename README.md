@@ -1,5 +1,7 @@
 # Linux kernel for the Meizu M5c — LineageOS 20
 
+> Historical copy. The maintained branch is [ReMeizu/android_kernel_meizu_m5c · lineage-20.0](https://github.com/ReMeizu/android_kernel_meizu_m5c/tree/lineage-20.0).
+
 Linux 4.9 kernel for the Meizu M5c (MediaTek MT6737M), used for Android 13 /
 LineageOS 20.
 
